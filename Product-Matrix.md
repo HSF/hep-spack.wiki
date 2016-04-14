@@ -1,4 +1,4 @@
-This is a matrix of builds of hep-sf packages that have built by OS.
+This is a matrix of hep-sf packages that have successfully built by OS.
 
 |   | OSX10.10  | SL7  | SLF6  |  Ubuntu14.04 |
 |---|---|---|---|---|
