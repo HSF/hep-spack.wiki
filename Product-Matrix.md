@@ -14,5 +14,5 @@ This is a matrix of hep-sf packages that have successfully built.
 |py-mistune@0.7.1 | Y | Y | Y | Y |
 |py-py2neo@2.0.8| Y | Y | Y | Y |
 |xerces-c@3.1.3 | Y | Y | Y | Y | Y |
-|xrootd@4.3.0 | ? | N | Y | Y | Y |
-|lcov@1.12| ? | Y | Y | Y | Y |
+|xrootd@4.3.0 | N | N | Y | Y | Y |
+|lcov@1.12| N | Y | Y | Y | Y |
