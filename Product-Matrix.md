@@ -8,11 +8,11 @@ This is a matrix of hep-sf packages that have successfully built.
 |geant4@4.10.1.p03| Y | Y | Y | Y |
 |clhep@2.3.11 | Y | Y | Y | Y |
 |cppunit@1.2.11| Y | Y | Y | Y |
-|gccxml@20150423| Y | N | Y | Y |
+|gccxml@20150423| Y | Y | Y | Y |
 |fastjet@3.1.3 | Y | Y | Y | Y |
 |graphviz@2.38.0 | Y | Y | Y | Y |
 |py-mistune@0.7.1 | Y | Y | Y | Y |
 |py-py2neo@2.0.8| Y | Y | Y | Y |
 |xerces-c@3.1.3 | Y | Y | Y | Y | Y |
-|xrootd@4.3.0 | N | N | Y | Y | Y |
+|xrootd@4.3.0 | Y | Y | Y | Y | Y |
 |lcov@1.12| N | Y | Y | Y | Y |
