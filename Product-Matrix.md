@@ -13,6 +13,6 @@ This is a matrix of hep-sf packages that have successfully built with gcc 4.9.3 
 |graphviz@2.38.0 | Y | Y | Y | Y |
 |py-mistune@0.7.1 | Y | Y | Y | Y |
 |py-py2neo@2.0.8| Y | Y | Y | Y |
-|xerces-c@3.1.3%gcc@4.9.3 | Y | Y | Y | Y |
-|xrootd@4.3.0%gcc@4.9.3 | N | Y | Y | Y |
-|lcov@1.12%gcc@4.9.3 | Y | Y | Y | Y |
+|xerces-c@3.1.3 | Y | Y | Y | Y |
+|xrootd@4.3.0 | N | Y | Y | Y |
+|lcov@1.12| Y | Y | Y | Y |
