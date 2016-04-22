@@ -2,7 +2,7 @@ This is a matrix of hep-sf packages that have successfully built.
 
 | OS  | OSX10.10 | SL7  | SLF6  |  Ubuntu14.04 |    
 |---|---|---|---|---|---|
-|compiler| Xcode7.1 | gcc49 | gcc49 | gcc49 |  
+|compiler| Xcode7.1+gfortran5 | gcc49 | gcc49 | gcc49 |  
 |root@6.07.02| Y | Y | Y | Y|
 |root@6.06.02| Y | Y | Y | Y |
 |geant4@4.10.1.p03| Y | Y | Y | Y |
