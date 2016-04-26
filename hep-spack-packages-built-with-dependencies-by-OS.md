@@ -1,0 +1,119 @@
+### OSX10.10 / Xcode 7.1
+
+```
+spack find
+==> 25 installed packages.
+-- darwin-x86_64 / gcc@4.2.1 ------------------------------------
+gcc@4.9.3~binutils~gold  gmp@6.1.0  mpc@1.0.3  mpfr@3.1.4
+
+-- darwin-x86_64 / gcc@4.9.3 ------------------------------------
+bzip2@1.0.6                                   ghostscript@9.16      ncurses@6.0     root@6.07.02  zlib@1.2.8
+cmake@3.5.2~doc+ncurses+openssl~qt            graphviz@2.38.0       openssl@1.0.2f  sqlite@3.8.5  
+environment-modules@3.2.10                    gsl@2.1               pcre@8.38       swig@3.0.2    
+fftw@3.3.4+float+long_double~mpi~openmp~quad  jpeg@9a               python@2.7.11   tcl@8.6.5     
+freetype@2.5.3                                libxml2@2.9.2+python  readline@6.3    xz@5.2.2      
+```
+### SL7 / gcc 4.8.5
+
+```
+ spack find 
+==> 52 installed packages.
+-- linux-x86_64 / gcc@4.8.5 -------------------------------------
+binutils@2.26+gold~krellpatch~libiberty  gcc@4.9.3+binutils+gold  gmp@6.1.0  mpc@1.0.3  mpfr@3.1.4
+
+-- linux-x86_64 / gcc@4.9.3 -------------------------------------
+boost@1.60.0+atomic+chrono~cxx14+date_time~debug+filesystem+graph~icu_support+iostreams+locale+log+math~mpi+multithreaded+program_options~python+random+regex+serialization+shared+signals+singlethreaded+system+test+thread+wave
+bzip2@1.0.6                                                                                                                                                                                                                      
+cmake@3.5.1~doc+ncurses+openssl~qt                                                                                                                                                                                               
+cmake@3.5.2~doc+ncurses+openssl~qt                                                                                                                                                                                               
+cppunit@1.12.1                                                                                                                                                                                                                   
+dbus@1.11.2                                                                                                                                                                                                                      
+expat@2.1.0                                                                                                                                                                                                                      
+fastjet@3.1.3                                                                                                                                                                                                                    
+fftw@3.3.4+float+long_double~mpi~quad                                                                                                                                                                                            
+freetype@2.5.3                                                                                                                                                                                                                   
+gccxml@20150423                                                                                                                                                                                                                  
+geant4@10.01.p03                                                                                                                                                                                                                 
+ghostscript@9.16                                                                                                                                                                                                                 
+glib@2.42.1                                                                                                                                                                                                                      
+graphviz@2.38.0                                                                                                                                                                                                                  
+gsl@2.1                                                                                                                                                                                                                          
+jpeg@9a                                                                                                                                                                                                                          
+lcms@2.6                                                                                                                                                                                                                         
+lcov@1.12                                                                                                                                                                                                                        
+libevent@2.0.21+openssl                                                                                                                                                                                                          
+libffi@3.2.1                                                                                                                                                                                                                     
+libmng@2.0.2                                                                                                                                                                                                                     
+libpng@1.6.16                                                                                                                                                                                                                    
+libtiff@4.0.3                                                                                                                                                                                                                    
+libxcb@1.11.1                                                                                                                                                                                                                    
+libxml2@2.9.2~python                                                                                                                                                                                                             
+libxml2@2.9.2+python                                                                                                                                                                                                             
+ncurses@6.0                                                                                                                                                                                                                      
+openssl@1.0.2g                                                                                                                                                                                                                   
+pcre@8.38                                                                                                                                                                                                                        
+py-mistune@0.7.1                                                                                                                                                                                                                 
+py-py2neo@2.0.8                                                                                                                                                                                                                  
+py-setuptools@20.7.0                                                                                                                                                                                                             
+python@2.7.11                                                                                                                                                                                                                    
+qt@4.8.6~gtk~krellpatch~mesa                                                                                                                                                                                                     
+readline@6.3                                                                                                                                                                                                                     
+root@6.06.02                                                                                                                                                                                                                     
+root@6.07.02                                                                                                                                                                                                                     
+sqlite@3.8.5                                                                                                                                                                                                                     
+swig@3.0.2                                                                                                                                                                                                                       
+tbb@4.4.3                                                                                                                                                                                                                        
+tmux@2.1                                                                                                                                                                                                                         
+xcb-proto@1.11                                                                                                                                                                                                                   
+xerces
+-c@3.1.3                                                                                                                                                                                                                   
+xrootd@4.3.0                                                                                                                                                                                                                     
+xz@5.2.2                                                                                                                                                                                                                         
+zlib@1.2.8                       
+```
+
+### SLF6 / gcc 4.4.7
+
+```
+==> 41 installed packages.
+-- linux-x86_64 / gcc@4.4.7 -------------------------------------
+binutils@2.26+gold~krellpatch~libiberty  gcc@4.9.3+binutils+gold  gmp@6.1.0  mpc@1.0.3  mpfr@3.1.4
+
+-- linux-x86_64 / gcc@4.9.3 -------------------------------------
+boost@1.60.0+atomic+chrono~cxx14+date_time~debug+filesystem+graph~icu_support+iostreams+locale+log+math~mpi+multithreaded+program_options~python+random+regex+serialization+shared+signals+singlethreaded+system+test+thread+wave
+bzip2@1.0.6                                                                                                                                                                                                                      
+clhep@2.3.1.1+cxx14~debug                                                                                                                                                                                                        
+cmake@3.5.1~doc+ncurses+openssl~qt                                                                                                                                                                                               
+cmake@3.5.2~doc+ncurses+openssl~qt                                                                                                                                                                                               
+cppunit@1.12.1                                                                                                                                                                                                                   
+fastjet@3.1.3                                                                                                                                                                                                                    
+fftw@3.3.4+float+long_double~mpi~quad                                                                                                                                                                                            
+freetype@2.5.3                                                                                                                                                                                                                   
+gccxml@20150423                                                                                                                                                                                                                  
+geant4@10.01.p03                                                                                                                                                                                                                 
+ghostscript@9.16                                                                                                                                                                                                                 
+graphviz@2.38.0                                                                                                                                                                                                                  
+gsl@2.1                                                                                                                                                                                                                          
+jpeg@9a                                                                                                                                                                                                                          
+lcov@1.12                                                                                                                                                                                                                        
+libpng@1.6.16                                                                                                                                                                                                                    
+libxml2@2.9.2~python                                                                                                                                                                                                             
+libxml2@2.9.2+python                                                                                                                                                                                                             
+ncurses@6.0                                                                                                                                                                                                                      
+openssl@1.0.2g                                                                                                                                                                                                                   
+pcre@8.38                                                                                                                                                                                                                        
+py-mistune@0.7.1                                                                                                                                                                                                                 
+py-py2neo@2.0.8                                                                                                                                                                                                                  
+py-setuptools@20.7.0                                                                                                                                                                                                             
+python@2.7.11                                                                                                                                                                                                                    
+readline@6.3                                                                                                                                                                                                                     
+root@6.06.02                                                                                                                                                                                                                     
+root@6.07.02                                                                                                                                                                                                                     
+sqlite@3.8.5                                                                                                                                                                                                                     
+swig@3.0.2                                                                                                                                                                                                                       
+tbb@4.4.3                                                                                                                                                                                                                        
+xerces-c@3.1.3                                                                                                                                                                                                                   
+xrootd@4.3.0                                                                                                                                                                                                                     
+xz@5.2.2                                                                                                                                                                                                                         
+zlib@1.2.8                                                                                                                                                                     
+```
