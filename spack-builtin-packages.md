@@ -1,80 +1,135 @@
 
 ```
 spack list
-==> 368 packages.
-activeharmony        flex           libsigsegv            patchelf             py-sympy           
-adept-utils          fltk           libsodium             pcre                 py-tappy           
-apex                 flux           libtiff               pcre2                py-tuiview         
-apr                  fontconfig     libtool               pdt                  py-twisted         
-apr-util             freetype       libunwind             petsc                py-urwid           
-arpack               gasnet         libuuid               pidx                 py-virtualenv      
-arpack-ng            gcc            libxc                 pixman               py-wheel           
-asciidoc             gdal           libxcb                pkg-config           py-yapf            
-astyle               gdb            libxml2               pmgr_collective      python             
-atk                  gdk-pixbuf     libxshmfence          postgresql           qhull              
-atlas                geos           libxslt               ppl                  qrupdate           
-atop                 gettext        llvm                  proj                 qt                 
-autoconf             gflags         llvm-lld              protobuf             qthreads           
-automaded            ghostscript    lmdb                  py-astropy           R                  
-automake             git            lmod                  py-basemap           ravel              
-bash                 gl2ps          lua                   py-biopython         readline           
-bear                 glib           lwgrp                 py-blessings         rose               
-bib2xhtml            glm            lwm2                  py-bottleneck        rsync              
-binutils             global         m4                    py-cffi              ruby               
-bison                glog           matio                 py-coverage          SAMRAI             
-blitz                glpk           mbedtls               py-cython            samtools           
-boost                gmp            memaxes               py-dask              scalasca           
-bowtie2              gmsh           mesa                  py-dateutil          scorep             
-boxlib               gnuplot        metis                 py-decorator         scotch             
-bzip2                gnutls         Mitos                 py-epydoc            scr                
-cairo                googletest     mpc                   py-funcsigs          silo               
-caliper              gperf          mpe2                  py-genders           slepc              
-callpath             gperftools     mpfr                  py-gnuplot           snappy             
-cblas                graphlib       mpibash               py-h5py              sparsehash         
-cbtf                 graphviz       mpich                 py-ipython           spindle            
-cbtf-argonavis       gromacs        mpileaks              py-lockfile          spot               
-cbtf-krell           gsl            mrnet                 py-mako              sqlite             
-cbtf-lanl            gtkplus        mumps                 py-matplotlib        stat               
-cereal               harfbuzz       munge                 py-mock              subversion         
-cfitsio              hdf            muparser              py-mpi4py            suite-sparse       
-cgal                 hdf5           muster                py-mpmath            sundials           
-cgm                  hoomd-blue     mvapich2              py-mx                superlu-dist       
-cityhash             hpx5           nasm                  py-mysqldb1          swig               
-cleverleaf           hwloc          ncdu                  py-netcdf            szip               
-cloog                hypre          ncurses               py-networkx          tar                
-cmake                icu            ncview                py-nose              task               
-cmocka               icu4c          ndiff                 py-numexpr           taskd              
-coreutils            ImageMagick    netcdf                py-numpy             tau                
-cppcheck             intltool       netcdf-cxx            py-pandas            tbb                
-cram                 ipopt          netcdf-cxx4           py-pbr               tcl                
-cryptopp             isl            netcdf-fortran        py-periodictable     tetgen             
-cscope               jdk            netgauge              py-pexpect           texinfo            
-cube                 jemalloc       netlib-lapack         py-phonopy           the_silver_searcher
-cuda                 jpeg           netlib-scalapack      py-pil               thrift             
-curl                 judy           nettle                py-pillow            tk                 
-czmq                 julia          ninja                 py-pmw               tmux               
-dakota               kealib         numdiff               py-pychecker         tmuxinator         
-damselfly            launchmon      oce                   py-pycparser         triangle           
-dbus                 lcms           octave                py-pyelftools        trilinos           
-dealii               leveldb        ompss                 py-pygments          udunits2           
-dia                  libarchive     ompt-openmp           py-pylint            uncrustify         
-docbook-xml          libcerf        opari2                py-pypar             util-linux         
-doxygen              libcircle      openblas              py-pyparsing         valgrind           
-dri2proto            libdrm         opencv                py-pyqt              vim                
-dtcmp                libdwarf       openjpeg              py-pyside            vtk                
-dyninst              libedit        openmpi               py-pytables          wget               
-eigen                libelf         openspeedshop         py-python-daemon     wx                 
-elfutils             libevent       openssl               py-pytz              wxpropgrid         
-elk                  libffi         osu-micro-benchmarks  py-pyyaml            xcb-proto          
-elpa                 libgcrypt      otf                   py-rpy2              xerces-c           
-emacs                libgd          otf2                  py-scientificpython  xz                 
-environment-modules  libgpg-error   p4est                 py-scikit-image      yasm               
-espresso             libjpeg-turbo  pango                 py-scikit-learn      zeromq             
-exodusii             libjson-c      papi                  py-scipy             zfp                
-expat                libmng         parallel-netcdf       py-setuptools        zlib               
-extrae               libmonitor     paraver               py-shiboken          zoltan             
-exuberant-ctags      libNBC         paraview              py-sip               zsh                
-fftw                 libpciaccess   parmetis              py-six               
-fish                 libpng         parpack               py-sphinx            
-        
+==> 388 packages.
+activeharmony        kealib                py-h5py            
+adept-utils          launchmon             py-ipython         
+apex                 lcgcmake              py-jdcal           
+apr                  lcms                  py-lockfile        
+apr-util             lcov                  py-mako            
+arpack               leveldb               py-matplotlib      
+arpack-ng            libarchive            py-mistune         
+asciidoc             libcerf               py-mock            
+astyle               libcircle             py-mpi4py          
+atk                  libdrm                py-mpmath          
+atlas                libdwarf              py-mx              
+atop                 libedit               py-mysqldb1        
+autoconf             libelf                py-netcdf          
+automaded            libevent              py-networkx        
+automake             libffi                py-nose            
+bash                 libgcrypt             py-numexpr         
+bear                 libgd                 py-numpy           
+bib2xhtml            libgpg-error          py-openpyxl        
+binutils             libjpeg-turbo         py-pandas          
+bison                libjson-c             py-pbr             
+blitz                libmng                py-periodictable   
+boost                libmonitor            py-pexpect         
+bowtie2              libNBC                py-phonopy         
+boxlib               libpciaccess          py-pil             
+bzip2                libpng                py-pillow          
+cairo                libsigsegv            py-pmw             
+caliper              libsodium             py-py2neo          
+callpath             libtiff               py-pychecker       
+cblas                libtool               py-pycparser       
+cbtf                 libunwind             py-pyelftools      
+cbtf-argonavis       libuuid               py-pygments        
+cbtf-krell           libxc                 py-pylint          
+cbtf-lanl            libxcb                py-pypar           
+cereal               libxml2               py-pyparsing       
+cfitsio              libxshmfence          py-pyqt            
+cgal                 libxslt               py-pyside          
+cgm                  llvm                  py-pytables        
+cityhash             llvm-lld              py-python-daemon   
+cleverleaf           lmdb                  py-pytz            
+clhep                lmod                  py-pyyaml          
+cloog                lua                   py-rpy2            
+cmake                lwgrp                 py-scientificpython
+cmocka               lwm2                  py-scikit-image    
+coreutils            m4                    py-scikit-learn    
+cppcheck             matio                 py-scipy           
+cppunit              mbedtls               py-setuptools      
+cram                 memaxes               py-shiboken        
+cryptopp             mesa                  py-sip             
+cscope               metis                 py-six             
+cube                 mfem                  py-sphinx          
+cuda                 Mitos                 py-SQLAlchemy      
+curl                 mpc                   py-sympy           
+czmq                 mpe2                  py-tappy           
+dakota               mpfr                  py-tuiview         
+damselfly            mpibash               py-twisted         
+dbus                 mpich                 py-urwid           
+dealii               mpileaks              py-virtualenv      
+dia                  mrnet                 py-wheel           
+docbook-xml          mumps                 py-xlrd            
+doxygen              munge                 py-yapf            
+dri2proto            muparser              python             
+dtcmp                muster                qhull              
+dyninst              mvapich2              qrupdate           
+eigen                nasm                  qt                 
+elfutils             ncdu                  qthreads           
+elk                  ncurses               R                  
+elpa                 ncview                ravel              
+emacs                ndiff                 readline           
+environment-modules  netcdf                root               
+espresso             netcdf-cxx            root5              
+exodusii             netcdf-cxx4           rose               
+expat                netcdf-fortran        rsync              
+extrae               netgauge              ruby               
+exuberant-ctags      netlib-lapack         SAMRAI             
+fastjet              netlib-scalapack      samtools           
+fftw                 nettle                scalasca           
+fish                 ninja                 scorep             
+flex                 numdiff               scotch             
+fltk                 oce                   scr                
+flux                 octave                silo               
+fontconfig           ompss                 slepc              
+freetype             ompt-openmp           snappy             
+gasnet               opari2                sparsehash         
+gcc                  openblas              spindle            
+gccxml               opencv                spot               
+gdal                 openjpeg              sqlite             
+gdb                  openmpi               stat               
+gdk-pixbuf           openspeedshop         subversion         
+geant4               openssl               suite-sparse       
+geos                 osu-micro-benchmarks  sundials           
+gettext              otf                   superlu-dist       
+gflags               otf2                  swig               
+ghostscript          p4est                 szip               
+git                  pango                 tar                
+gl2ps                papi                  task               
+glib                 parallel-netcdf       taskd              
+glm                  paraver               tau                
+global               paraview              tbb                
+glog                 parmetis              tcl                
+glpk                 parpack               tetgen             
+gmp                  patchelf              texinfo            
+gmsh                 pcre                  the_silver_searcher
+gnuplot              pcre2                 thrift             
+gnutls               pdt                   tk                 
+googletest           petsc                 tmux               
+gperf                pidx                  tmuxinator         
+gperftools           pixman                triangle           
+graphlib             pkg-config            trilinos           
+graphviz             pmgr_collective       turbomole          
+gromacs              postgresql            udunits2           
+gsl                  ppl                   uncrustify         
+gtkplus              proj                  util-linux         
+harfbuzz             protobuf              valgrind           
+hdf                  py-astropy            vim                
+hdf5                 py-basemap            vtk                
+hoomd-blue           py-biopython          wget               
+hpx5                 py-blessings          wx                 
+hwloc                py-bottleneck         wxpropgrid         
+hypre                py-cffi               xcb-proto          
+icu                  py-coverage           xerces-c           
+icu4c                py-csvkit             xrootd             
+ImageMagick          py-cython             xz                 
+intltool             py-dask               yasm               
+ipopt                py-dateutil           zeromq             
+isl                  py-dbf                zfp                
+jdk                  py-decorator          zlib               
+jemalloc             py-epydoc             zoltan             
+jpeg                 py-funcsigs           zsh                
+judy                 py-genders            
+julia                py-gnuplot      
 ```
