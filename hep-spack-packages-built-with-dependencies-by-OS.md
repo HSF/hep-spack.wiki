@@ -1,16 +1,30 @@
 ### OSX10.10 / Xcode 7.1 and gcc 4.9.3
 
 ```
- spack find
-==> 46 installed packages.
+spack find
+==> 47 installed packages.
 -- darwin-x86_64 / clang@7.0.2-apple ----------------------------
-bzip2@1.0.6                                   jpeg@9a               readline@6.3
-cmake@3.5.2~doc+ncurses+openssl~qt            libpng@1.6.16         root@6.07.02
-fftw@3.3.4+float+long_double~mpi~openmp~quad  libxml2@2.9.2+python  sqlite@3.8.5
-freetype@2.5.3                                ncurses@6.0           swig@3.0.8  
-ghostscript@9.16                              openssl@1.0.2f        xz@5.2.2    
-graphviz@2.38.0                               pcre@8.38             zlib@1.2.8  
-gsl@2.1                                       python@2.7.11         
+boost@1.60.0+atomic+chrono~cxx14+date_time~debug+filesystem+graph~icu_support+iostreams+locale+log+math~mpi+multithreaded+program_options~python+random+regex+serialization+shared+signals+singlethreaded+system+test+thread+wave
+bzip2@1.0.6                                                                                                                                                                                                                      
+cmake@3.5.2~doc+ncurses+openssl~qt                                                                                                                                                                                               
+fftw@3.3.4+float+long_double~mpi~openmp~quad                                                                                                                                                                                     
+freetype@2.5.3                                                                                                                                                                                                                   
+ghostscript@9.16                                                                                                                                                                                                                 
+graphviz@2.38.0                                                                                                                                                                                                                  
+gsl@2.1                                                                                                                                                                                                                          
+jpeg@9a                                                                                                                                                                                                                          
+libpng@1.6.16                                                                                                                                                                                                                    
+libxml2@2.9.2+python                                                                                                                                                                                                             
+ncurses@6.0                                                                                                                                                                                                                      
+openssl@1.0.2f                                                                                                                                                                                                                   
+pcre@8.38                                                                                                                                                                                                                        
+python@2.7.11                                                                                                                                                                                                                    
+readline@6.3                                                                                                                                                                                                                     
+root@6.07.02                                                                                                                                                                                                                     
+sqlite@3.8.5                                                                                                                                                                                                                     
+swig@3.0.8                                                                                                                                                                                                                       
+xz@5.2.2                                                                                                                                                                                                                         
+zlib@1.2.8                                                                                                                                                                                                                       
 
 -- darwin-x86_64 / gcc@4.2.1 ------------------------------------
 gcc@4.9.3~binutils~gold  gmp@6.1.0  mpc@1.0.3  mpfr@3.1.4
@@ -37,7 +51,7 @@ sqlite@3.8.5
 swig@3.0.2                                                                                                                                                                                                                 
 tcl@8.6.5                                                                                                                                                                                                                  
 xz@5.2.2                                                                                                                                                                                                                   
-zlib@1.2.8                                                                                            
+zlib@1.2.8                       
 ```
 ### SL7 / gcc 4.8.5
 
