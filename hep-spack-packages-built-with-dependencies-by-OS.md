@@ -134,3 +134,21 @@ xrootd@4.3.0
 xz@5.2.2                                                                                                                                                                                                                         
 zlib@1.2.8                                                                                                                                                                     
 ```
+
+### Ubuntu 14.04 / gcc 4.8
+
+```
+==> 44 installed packages.
+-- linux-x86_64 / gcc@4.8 ---------------------------------------
+binutils@2.26+gold~krellpatch~libiberty  flex@2.5.39              gcc@5.3.0+binutils+gold  isl@0.14         m4@1.4.17+sigsegv  mpfr@3.1.4  
+bison@3.0.4                              gcc@4.9.3+binutils+gold  gmp@6.1.0                libsigsegv@2.10  mpc@1.0.3          
+
+-- linux-x86_64 / gcc@4.9.3 -------------------------------------
+bison@3.0.4                            flex@2.5.39         graphviz@2.38.0       m4@1.4.17+sigsegv  py-setuptools@20.7.0  xrootd@4.3.0
+bzip2@1.0.6                            freetype@2.5.3      jpeg@9a               ncurses@6.0        python@2.7.11         xz@5.2.2    
+clhep@2.3.1.1+cxx14~debug              gccxml@20150423     lcov@1.12             openssl@1.0.2g     readline@6.3          zlib@1.2.8  
+cmake@3.5.2~doc+ncurses+openssl~qt     geant4@4.10.01.p03  libpng@1.6.16         pcre@8.38          sqlite@3.8.5          
+fastjet@3.1.3                          ghostscript@9.16    libsigsegv@2.10       py-mistune@0.7.1   swig@3.0.2            
+fftw@3.3.4+float+long_double~mpi~quad  gmp@6.1.0           libxml2@2.9.2+python  py-py2neo@2.0.8    xerces-c@3.1.3        
+
+```
