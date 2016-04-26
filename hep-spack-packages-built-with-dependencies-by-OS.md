@@ -1,4 +1,4 @@
-### OSX10.10 / Xcode 7.1 and gcc 4.9.3
+### OSX10.10 / Xcode 7.1
 
 ```
 spack find
@@ -28,6 +28,11 @@ zlib@1.2.8
 
 -- darwin-x86_64 / gcc@4.2.1 ------------------------------------
 gcc@4.9.3~binutils~gold  gmp@6.1.0  mpc@1.0.3  mpfr@3.1.4
+
+```
+### OSX10.10 / gcc 4.9.3
+
+```
 
 -- darwin-x86_64 / gcc@4.9.3 ------------------------------------
 boost@1.60.0+atomic+chrono+date_time~debug+filesystem+graph~icu_support+iostreams+locale+log+math~mpi+multithreaded+program_options~python+random+regex+serialization+shared+signals+singlethreaded+system+test+thread+wave
