@@ -1,4 +1,4 @@
-This is a matrix of hep-sf packages that have successfully built.
+This is a matrix of hep-spack packages that have successfully built.
 
 | OS  | OSX10.10 | SL7  | SLF6  |  Ubuntu14.04 |    
 |---|---|---|---|---|---|
@@ -15,4 +15,3 @@ This is a matrix of hep-sf packages that have successfully built.
 |py-py2neo@2.0.8| Y | Y | Y | Y |
 |xerces-c@3.1.3 | Y | Y | Y | Y | Y |
 |xrootd@4.3.0 | Y | Y | Y | Y | Y |
-
